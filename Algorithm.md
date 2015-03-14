@@ -10,7 +10,7 @@ Thick lens use in cameras can lead to radial distortion. One of the simplified d
 
 (Xd,Yd) are the distorted image position and (Xu,Yu) are the undistorted correct position. The values (k1,k2) that depends on the camera can be calibrated using some standard techniques.
 
-[[images/algorithm/RD_IP_original.JPG|width=250px|align=left]]  [[images/algorithm/RD_IP_wiki.jpg|width=250px|align=right]]
+[[images/algorithm/RD_IP_original.JPG|width=300px|align=left]]  [[images/algorithm/RD_IP_wiki.jpg|width=3000px|align=right]]
 *Above: Left - Original Image | Right - Image After Radial Distortion Correction and Projection*
 
 ## SIFT Feature Detection & RANSAC
