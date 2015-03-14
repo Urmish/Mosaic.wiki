@@ -13,5 +13,11 @@ Thick lens use in cameras can lead to radial distortion. One of the simplified d
 ## SIFT Feature Detection & RANSAC
 We used the VLFeat Library to implement these functions. SIFT Algorithm is used to find keypoints in an image. These keypoints are fed to RANSAC which tries to map the two images.
 
+[[images/algorithm/RD_IP_original.jpg|width=500px|align=center]]  
+*Above: Original Image*
+
+[[images/algorithm/RD_IP_wiki.jpg|width=500px|align=center]]  
+*Above: Image After Radial Distortion Correction and Projection*
+
 ## Image Blending and Cropping
 Check the Extras Page
