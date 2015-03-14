@@ -5,7 +5,7 @@ Forward Warping the source image onto cylindrical surface can lead to holes in t
 # Radial Distortion
 Thick lens use in cameras can lead to radial distortion. One of the simplified distortion model that is commonly used is
 
-                                                           Xd = Xu( 1 + k1*r^2 + k2*r^4)
-                                                           Yd = Yu( 1 + k1*r^2 + k2*r^4 )
+                                            Xd = Xu( 1 + k1*r^2 + k2*r^4)
+                                            Yd = Yu( 1 + k1*r^2 + k2*r^4 )
 
 (Xd,Yd) are the distorted image position and (Xu,Yu) are the undistorted correct position. The values (k1,k2) that depends on the camera can be calibrated using some standard techniques.
