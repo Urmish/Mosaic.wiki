@@ -18,6 +18,7 @@ We used the VLFeat Library to implement these functions. SIFT Algorithm is used 
 *Below: Some SIFT features overlaid on the image* 
 [[images/algorithm/SIFT.jpg|width=600px|align=center]]
 ## Image Blending 
-We use edge feathering to implement blending. It takes the weighted value of intensity of the two images. The weighted values are calculated based on distance the nearest point on edge on each side.
+We use *edge feathering* to implement blending. It takes the weighted value of intensity of the two images. The weighted values are calculated based on distance the nearest point on edge on each side.
 
 ## Image Cropping
+Explained in Extras
