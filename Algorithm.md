@@ -9,3 +9,6 @@ Thick lens use in cameras can lead to radial distortion. One of the simplified d
                                     Yd = Yu( 1 + k1*r^2 + k2*r^4 )
 
 (Xd,Yd) are the distorted image position and (Xu,Yu) are the undistorted correct position. The values (k1,k2) that depends on the camera can be calibrated using some standard techniques.
+
+# SIFT Feature Detection & RANSAC
+We used the VLFeat Library to implement these functions. SIFT Algorithm is used to find keypoints in an image. These keypoints are fed to RANSAC which tries to map the two images.
