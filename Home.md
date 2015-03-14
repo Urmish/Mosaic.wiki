@@ -10,6 +10,6 @@ This project is an implementation of a Panoramic Mosaic Stitching. This document
 
 # Additional Features
 1. Exposure Correction
-2. Our Take on the Blending Function
-3. A novel approach to Cropping
+2. Our take on Blending - "Distance Transformed Alpha Blending"
+3. An intelligent cropping mechanism - "Hill Cropper"
 4. Pyramid Blending?
