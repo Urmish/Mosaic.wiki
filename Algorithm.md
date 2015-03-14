@@ -17,5 +17,7 @@ Thick lens use in cameras can lead to radial distortion. One of the simplified d
 We used the VLFeat Library to implement these functions. SIFT Algorithm is used to find keypoints in an image. These keypoints are fed to RANSAC which tries to map the two images.
 *Below: Some SIFT features overlaid on the image* 
 [[images/algorithm/SIFT.jpg|width=600px|align=center]]
-## Image Blending and Cropping
-Check the Extras Page
+## Image Blending 
+We use edge feathering to implement blending. It takes the weighted value of intensity of the two images. The weighted values are calculated based on distance the nearest point on edge on each side.
+
+## Image Cropping
