@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<panoramaStudioViewer version="3.0">
+    <image projection="cubic" multilevel="true" baseindex="1">
+      <bitmap width="6227" height="6227" tilesize="480"> 
+        <front src="tenneyPanorama_tiles/tenneyPanorama_t_1f_%0y_%0x.jpg"/>
+        <back src="tenneyPanorama_tiles/tenneyPanorama_t_1b_%0y_%0x.jpg"/>
+        <left src="tenneyPanorama_tiles/tenneyPanorama_t_1l_%0y_%0x.jpg"/>
+        <right src="tenneyPanorama_tiles/tenneyPanorama_t_1r_%0y_%0x.jpg"/>
+        <up src="tenneyPanorama_tiles/tenneyPanorama_t_1u_%0y_%0x.jpg"/>
+        <down src="tenneyPanorama_tiles/tenneyPanorama_t_1d_%0y_%0x.jpg"/>
+      </bitmap>
+      <bitmap width="3113" height="3113" tilesize="480"> 
+        <front src="tenneyPanorama_tiles/tenneyPanorama_t_2f_%0y_%0x.jpg"/>
+        <back src="tenneyPanorama_tiles/tenneyPanorama_t_2b_%0y_%0x.jpg"/>
+        <left src="tenneyPanorama_tiles/tenneyPanorama_t_2l_%0y_%0x.jpg"/>
+        <right src="tenneyPanorama_tiles/tenneyPanorama_t_2r_%0y_%0x.jpg"/>
+        <up src="tenneyPanorama_tiles/tenneyPanorama_t_2u_%0y_%0x.jpg"/>
+        <down src="tenneyPanorama_tiles/tenneyPanorama_t_2d_%0y_%0x.jpg"/>
+      </bitmap>
+      <bitmap width="1556" height="1556" tilesize="480"> 
+        <front src="tenneyPanorama_tiles/tenneyPanorama_t_3f_%0y_%0x.jpg"/>
+        <back src="tenneyPanorama_tiles/tenneyPanorama_t_3b_%0y_%0x.jpg"/>
+        <left src="tenneyPanorama_tiles/tenneyPanorama_t_3l_%0y_%0x.jpg"/>
+        <right src="tenneyPanorama_tiles/tenneyPanorama_t_3r_%0y_%0x.jpg"/>
+        <up src="tenneyPanorama_tiles/tenneyPanorama_t_3u_%0y_%0x.jpg"/>
+        <down src="tenneyPanorama_tiles/tenneyPanorama_t_3d_%0y_%0x.jpg"/>
+      </bitmap>
+      <bitmap width="778" height="778" tilesize="480"> 
+        <front src="tenneyPanorama_tiles/tenneyPanorama_t_4f_%0y_%0x.jpg"/>
+        <back src="tenneyPanorama_tiles/tenneyPanorama_t_4b_%0y_%0x.jpg"/>
+        <left src="tenneyPanorama_tiles/tenneyPanorama_t_4l_%0y_%0x.jpg"/>
+        <right src="tenneyPanorama_tiles/tenneyPanorama_t_4r_%0y_%0x.jpg"/>
+        <up src="tenneyPanorama_tiles/tenneyPanorama_t_4u_%0y_%0x.jpg"/>
+        <down src="tenneyPanorama_tiles/tenneyPanorama_t_4d_%0y_%0x.jpg"/>
+      </bitmap>
+      <bitmap width="389" height="389" tilesize="480"> 
+        <front src="tenneyPanorama_tiles/tenneyPanorama_t_5f_%0y_%0x.jpg"/>
+        <back src="tenneyPanorama_tiles/tenneyPanorama_t_5b_%0y_%0x.jpg"/>
+        <left src="tenneyPanorama_tiles/tenneyPanorama_t_5l_%0y_%0x.jpg"/>
+        <right src="tenneyPanorama_tiles/tenneyPanorama_t_5r_%0y_%0x.jpg"/>
+        <up src="tenneyPanorama_tiles/tenneyPanorama_t_5u_%0y_%0x.jpg"/>
+        <down src="tenneyPanorama_tiles/tenneyPanorama_t_5d_%0y_%0x.jpg"/>
+      </bitmap>
+      <preview src="tenneyPanorama_tiles/tenneyPanorama_preview.jpg" />
+      <fallback projection="cylindrical"> 
+        <small stripe_width="148" stripe_height="756" overlap="2"> 
+          <face num="0" src="tenneyPanorama_tiles/tenneyPanorama354_s_f0.jpg"/>
+          <face num="1" src="tenneyPanorama_tiles/tenneyPanorama354_s_f1.jpg"/>
+          <face num="2" src="tenneyPanorama_tiles/tenneyPanorama354_s_f2.jpg"/>
+          <face num="3" src="tenneyPanorama_tiles/tenneyPanorama354_s_f3.jpg"/>
+          <face num="4" src="tenneyPanorama_tiles/tenneyPanorama354_s_f4.jpg"/>
+          <face num="5" src="tenneyPanorama_tiles/tenneyPanorama354_s_f5.jpg"/>
+          <face num="6" src="tenneyPanorama_tiles/tenneyPanorama354_s_f6.jpg"/>
+          <face num="7" src="tenneyPanorama_tiles/tenneyPanorama354_s_f7.jpg"/>
+          <face num="8" src="tenneyPanorama_tiles/tenneyPanorama354_s_f8.jpg"/>
+          <face num="9" src="tenneyPanorama_tiles/tenneyPanorama354_s_f9.jpg"/>
+          <face num="10" src="tenneyPanorama_tiles/tenneyPanorama354_s_f10.jpg"/>
+          <face num="11" src="tenneyPanorama_tiles/tenneyPanorama354_s_f11.jpg"/>
+          <face num="12" src="tenneyPanorama_tiles/tenneyPanorama354_s_f12.jpg"/>
+          <face num="13" src="tenneyPanorama_tiles/tenneyPanorama354_s_f13.jpg"/>
+          <face num="14" src="tenneyPanorama_tiles/tenneyPanorama354_s_f14.jpg"/>
+          <face num="15" src="tenneyPanorama_tiles/tenneyPanorama354_s_f15.jpg"/>
+          <face num="16" src="tenneyPanorama_tiles/tenneyPanorama354_s_f16.jpg"/>
+          <face num="17" src="tenneyPanorama_tiles/tenneyPanorama354_s_f17.jpg"/>
+        </small> 
+        <medium stripe_width="307" stripe_height="1585" overlap="2"> 
+          <face num="0" src="tenneyPanorama_tiles/tenneyPanorama354_m_f0.jpg"/>
+          <face num="1" src="tenneyPanorama_tiles/tenneyPanorama354_m_f1.jpg"/>
+          <face num="2" src="tenneyPanorama_tiles/tenneyPanorama354_m_f2.jpg"/>
+          <face num="3" src="tenneyPanorama_tiles/tenneyPanorama354_m_f3.jpg"/>
+          <face num="4" src="tenneyPanorama_tiles/tenneyPanorama354_m_f4.jpg"/>
+          <face num="5" src="tenneyPanorama_tiles/tenneyPanorama354_m_f5.jpg"/>
+          <face num="6" src="tenneyPanorama_tiles/tenneyPanorama354_m_f6.jpg"/>
+          <face num="7" src="tenneyPanorama_tiles/tenneyPanorama354_m_f7.jpg"/>
+          <face num="8" src="tenneyPanorama_tiles/tenneyPanorama354_m_f8.jpg"/>
+          <face num="9" src="tenneyPanorama_tiles/tenneyPanorama354_m_f9.jpg"/>
+          <face num="10" src="tenneyPanorama_tiles/tenneyPanorama354_m_f10.jpg"/>
+          <face num="11" src="tenneyPanorama_tiles/tenneyPanorama354_m_f11.jpg"/>
+          <face num="12" src="tenneyPanorama_tiles/tenneyPanorama354_m_f12.jpg"/>
+          <face num="13" src="tenneyPanorama_tiles/tenneyPanorama354_m_f13.jpg"/>
+          <face num="14" src="tenneyPanorama_tiles/tenneyPanorama354_m_f14.jpg"/>
+          <face num="15" src="tenneyPanorama_tiles/tenneyPanorama354_m_f15.jpg"/>
+          <face num="16" src="tenneyPanorama_tiles/tenneyPanorama354_m_f16.jpg"/>
+          <face num="17" src="tenneyPanorama_tiles/tenneyPanorama354_m_f17.jpg"/>
+        </medium> 
+        <preview src="tenneyPanorama_tiles/tenneyPanorama354_fb_preview.jpg" />
+      </fallback> 
+    </image>
+    <camera minpan="0.00" maxpan="221.77" mintilt="-29.36" maxtilt="29.36" maxzoom="1.5"     />
+    <view pan="110.89" tilt="0.00" hfov="88.07" />
+        <autoplay status="off" pan="2.00" tilt="0.00" zoom="1.00" restart="5.00" />
+    <toolbar visible="true" layout="0" design="12" 
+      fullscreenbutton="true" playbutton="true" 
+      buttonwidth="24" buttonheight="20" dpidependent="true" touchzoomonly="true"
+      align="leftbottom"  xoff="4" yoff="-4" 
+    />
+    <progress type="progressBar" text="Loading: %d%" style=" color:#ffffff; font-family: Arial,Helvetica,sans-serif; font-size: 12px; font-weight: bold; text-align:center; " filters="glow, #000000 ,1,2.0,2.0,3,1 ; glow,#000000,0.5,5.0,5.0,1,1"/>    <strings lang="en" />
+</panoramaStudioViewer>
